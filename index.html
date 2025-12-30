@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Image Editor</h1>
+    <main>
+      <div id="box">
+        <img
+          id="pic"
+          src="https://i.pinimg.com/736x/f8/39/51/f83951ec88310c11bd9f8aa3d62bd042.jpg"
+          alt="swag"
+        />
+        <h3>Brightness</h3>
+        <input
+          type="range"
+          name="Brightness"
+          id="one"
+          class="input"
+          min="100"
+          max="200"
+          oninput="bright()"
+          value="100"
+        />
+        <h3>Contrass</h3>
+        <input
+          type="range"
+          name="Contrast"
+          id="two"
+          class="input"
+          min="100"
+          max="200"
+          oninput="contrass()"
+          value="100"
+        />
+        <h3>Saturation</h3>
+        <input
+          type="range"
+          name="Saturation"
+          id="three"
+          class="input"
+          min="100"
+          max="500"
+          oninput="saturation()"
+          value="100"
+        />
+        <div class="btn-group">
+          <input type="file" id="fileInput" accept="image/*" hidden />
+          <button id="upload" type="button" class="btn">Upload</button>
+          <button id="save" type="button" class="btn">Save</button>
+        </div>
+      </div>
+    </main>
+    <div id="toast" class="toast">Image saved successfully ✔</div>
+    <script src="script.js"></script>
+  </body>
+</html>
